@@ -2,7 +2,7 @@ package abstractfactory;
 
 public class ToyotaFactory implements AutoPartsFactory {
     @Override
-    public Engine createEngine() {
+    public IEngine createEngine() {
         return new ToyotaEngine();
     }
 

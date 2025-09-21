@@ -2,7 +2,7 @@ package abstractfactory;
 
 public class TeslaFactory implements AutoPartsFactory {
     @Override
-    public Engine createEngine() {
+    public IEngine createEngine() {
         return new TeslaEngine();
     }
 
